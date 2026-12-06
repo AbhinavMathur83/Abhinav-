@@ -1,0 +1,6 @@
+{
+  "name": "HisabBook Pro",
+  "description": "Bilingual Personal Finance & Expense Manager with budgets, recurring bills, analytics reports, and optional cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
